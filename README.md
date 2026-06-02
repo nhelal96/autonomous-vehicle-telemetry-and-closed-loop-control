@@ -1,5 +1,9 @@
 # Autonomous Vehicle Telemetry & Closed-Loop Control System
 
+<p align="center">
+  <img src="docs/images/banner.png" alt="Autonomous Vehicle Telemetry & Closed-Loop Control System" width="650" />
+</p>
+
 This repository implements a complete, closed-loop vehicle guidance and telemetry logging system designed to drive vehicles autonomously in the CARLA simulation environment. By combining a multi-sensor data collection pipeline with classical Proportional-Integral-Derivative (PID) controllers, the system simulates real-world autonomous driving telemetry recording and trajectory tracking.
 
 ---
